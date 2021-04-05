@@ -1,5 +1,8 @@
-- As a player, I want to be able to select my game theme, so that I can play the same game with different characters and themes 
-- As a player, I want to be able to set the game mode, so that I can either play against a friend or against a computer 
-- As a player, I want to be able to set the game difficulty, so that I can compete against the computer in different levels of difficulty 
-- As a player, I want to be able to see the scores until all game ends, so that I can keep track of the progress of the game 
-- As a player, I want to be able to keep playing and change the theme when a match ends, so that I can keep track of the progress of the game
+- As a player, I want to be able to select my game theme, so that I can play the same game with different characters and themes (feature).
+- As a player, I want to be able to see the number of guesses I made, so that I can keep track of the progress of the game.
+- As a player, I want to be able to incorporate other characters in the game, so that I can customize the gaming experience.
+- As a player, I want to be able to view the characters, so I can make a correct guess on who the character is.
+- As a player, I want to be able to ask the program questions, so that I can guess the correct person by deduction.
+- As a player, I want to be able to see the rules, so that I can correctly play the game.
+- As a player, I want to be able to refer to my previous guesses, so I can keep track of the previous stated attributes.
+- As a developer, I want to ensure the program selects a random character each game, so the game will function properly and remain competitive.
