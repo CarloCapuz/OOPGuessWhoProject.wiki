@@ -5,4 +5,5 @@
 - As a player, I want to be able to ask the program questions, so that I can guess the correct person by deduction.
 - As a player, I want to be able to see the rules, so that I can correctly play the game.
 - As a player, I want to be able to refer to my previous guesses, so I can keep track of the previous stated attributes.
+- As a player, I want to be able to view the scoreboard to show my best scores, so that I can try to beat it.
 - As a game controller, I want to ensure the program selects a random character each game, so the game will function properly and remain competitive.
